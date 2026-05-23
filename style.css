@@ -1,0 +1,406 @@
+/* Жалпы стильдер */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: #4A90E2;    
+    --secondary-color: #FFB020;  
+    --dark-color: #2D3748;
+    --light-bg: #F7FAFC;
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Батырмалар */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: var(--dark-color);
+    box-shadow: 0 4px 15px rgba(255, 176, 32, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 176, 32, 0.6);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-nav {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 10px 20px;
+}
+
+/* Навигация */
+.navbar {
+    background-color: var(--white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--secondary-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Басты бет (Hero) */
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.badge {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hero-text h1 {
+    font-size: 44px;
+    font-weight: 800;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: var(--primary-color);
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #4A5568;
+    margin-bottom: 35px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* Жаңа Мотивациялық Блок Стилі (Суреттің орнына) */
+.motivation-box {
+    width: 380px;
+    background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+    border-radius: 30px;
+    padding: 40px 30px;
+    color: var(--white);
+    position: relative;
+    box-shadow: 0 15px 35px rgba(74, 144, 226, 0.3);
+    border: 5px solid rgba(255, 255, 255, 0.2);
+}
+
+.quote-icon {
+    font-size: 80px;
+    font-family: Georgia, serif;
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    opacity: 0.2;
+    line-height: 1;
+}
+
+.motivation-text {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+    font-style: italic;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.motivation-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 15px;
+}
+
+.star-rating {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.academy-tag {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--secondary-color);
+}
+
+/* Секциялар */
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #4A5568;
+    margin-bottom: 50px;
+    font-size: 16px;
+}
+
+/* Біз туралы */
+.about {
+    padding: 90px 0;
+}
+
+.about-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.about-card {
+    flex: 1;
+    background-color: var(--light-bg);
+    padding: 40px 30px;
+    border-radius: 24px;
+    transition: transform 0.3s ease;
+    border: 1px solid #E2E8F0;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Артықшылықтар */
+.advantages {
+    padding: 90px 0;
+    background-color: var(--light-bg);
+}
+
+.adv-list {
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.adv-item {
+    background-color: var(--white);
+    padding: 25px 30px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.adv-icon {
+    font-size: 36px;
+}
+
+.adv-info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.adv-info p {
+    font-size: 14px;
+    color: #4A5568;
+}
+
+/* Бағалар */
+.prices {
+    padding: 90px 0;
+}
+
+.price-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.price-card {
+    background-color: var(--white);
+    border: 2px solid #E2E8F0;
+    padding: 50px 35px;
+    border-radius: 24px;
+    width: 340px;
+    text-align: center;
+    position: relative;
+}
+
+.price-card.popular {
+    border-color: var(--secondary-color);
+    background-color: #FFFDF5;
+    box-shadow: 0 10px 30px rgba(255, 176, 32, 0.15);
+}
+
+.badge-pop {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--secondary-color);
+    color: var(--dark-color);
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.price-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.price-val {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+.price-card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 35px;
+}
+
+.price-card ul li {
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #4A5568;
+}
+
+.price-card ul li::before {
+    content: "✓ ";
+    color: #38A169;
+    font-weight: bold;
+}
+
+/* Футер */
+.footer {
+    background-color: var(--dark-color);
+    color: #A0AEC0;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text h1 {
+        font-size: 32px;
+    }
+    .motivation-box {
+        width: 100%;
+        max-width: 340px;
+    }
+    .about-grid, .price-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-card {
+        width: 100%;
+    }
+}
